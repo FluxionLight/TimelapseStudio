@@ -1,6 +1,8 @@
 # Third-party notices
 
-Timelapse Studio 0.1 is a native C++ / Qt Windows application. Its application source is included in `src/`; Windows SDK APIs provide capture and device access. It does not load OBS libraries or alter the OBS installation.
+Timelapse Studio 0.2.0 is a native C++ / Qt Windows application. Its application source is included in `src/`; Windows SDK APIs provide capture and device access. It does not load OBS libraries or alter the OBS installation.
+
+The original application code and assets are licensed under the MIT License; see `LICENSE`. Third-party components retain their respective licenses described below.
 
 ## Qt 6.11.1
 
@@ -8,7 +10,7 @@ Qt Core, GUI, Widgets, SVG and their plugin DLLs are dynamically linked. The sup
 
 - Project and licensing: https://www.qt.io/licensing/open-source-lgpl-obligations
 - Exact release source archives and module notices: https://download.qt.io/archive/qt/6.11/6.11.1/
-- Development SDK download used by this build: see `development/开发与验证.md`.
+- Development SDK download used by this build: see `build-deps/SOURCE.txt`.
 
 ## FFmpeg 9.0.2 essentials build by Gyan
 
