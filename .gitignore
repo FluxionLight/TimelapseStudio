@@ -1,0 +1,38 @@
+# This repository lives beside a working portable installation.
+# Track project files explicitly; keep recordings, settings and dependencies local.
+/*
+!/.gitignore
+!/README.md
+!/使用说明.md
+!/NOTICE.md
+!/build.cmd
+!/fetch_qt_sdk.py
+!/src/
+!/assets/
+!/licenses/
+!/development/
+/development/*
+!/development/relink.cmd
+!/tools/
+/tools/*
+!/tools/LICENSE
+!/tools/SOURCE.txt
+!/build-deps/
+/build-deps/*
+!/build-deps/SOURCE.txt
+
+# Compiler output and temporary files, including inside source directories.
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.exp
+*.log
+*.tmp
+*.bak
+__pycache__/
+.DS_Store
+Thumbs.db
